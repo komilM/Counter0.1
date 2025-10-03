@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.ota {
+    gap: 40px;
+    margin-top: 400px;
+    margin-left: 600px;
+}
+
+
+.reset {
+    height: 50px;
+    width: 100px;
+    border: 0px;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.plus {
+    height: 50px;
+    width: 100px;
+    border: 0px;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+
+.son{
+    font-size: 40px;
+    color: blue;
+}
